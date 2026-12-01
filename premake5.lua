@@ -39,9 +39,9 @@ project "GLFW"
 		
 		files
 		{
-			"src/x11_init.c",
-			"src/x11_monitor.c",
-			"src/x11_window.c",
+--			"src/x11_init.c",
+--			"src/x11_monitor.c",
+--			"src/x11_window.c",
 			"src/xkb_unicode.c",
 			"src/posix_module.c",
 			"src/posix_time.c",
